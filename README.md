@@ -1,96 +1,126 @@
-<h1 align="center">Hi 👋, I'm Sandeep Dharma Gouda</h1>
 
-<h3 align="center">
-Aspiring Software Developer | Python | AI & ML
-</h3>
+# Hi 👋, I'm Sandeep Dharma Gouda
 
-<p align="center">
+### Aspiring Software Developer | Python | Full Stack Development | AI & ML
+
 📍 Bengaluru, India | 🎓 MCA Student | 💼 Open to Work
-</p>
 
 ---
 
 ## 👨‍💻 About Me
 
-- 🎓 Pursuing MCA at The Oxford College of Engineering.
-- 💻 Interested in Software and Backend Development.
-- 🤖 Exploring Artificial Intelligence and Machine Learning.
-- 🚀 Seeking Software Developer opportunities.
+- 🎓 Pursuing MCA at The Oxford College of Engineering, Bengaluru.
+- 💻 Interested in Software Development and Full Stack Development.
+- 🐍 Building Python-based applications and REST APIs.
+- 🤖 Exploring Artificial Intelligence, Machine Learning and Deep Learning.
+- 🌱 Currently improving my programming and problem-solving skills.
+- 🚀 Open to Software Developer and AI Engineering Internship opportunities.
 
+---
 ## 🛠️ Technical Skills
 
 ![Skills](https://skillicons.dev/icons?i=python,java,js,mysql,git,linux)
 
 Python • Java • JavaScript • MySQL • Git • Linux
 
+---
+
 ## 🚀 Featured Projects
 
 ### 👁️ EyeCare AI
-**AI-Powered Eye Disease Detection System**
 
-- Retinal and External Eye Screening
+**AI-Based Eye Disease Detection and Screening System**
+
+An AI-powered educational screening application designed to analyse retinal and external eye images using Deep Learning and Computer Vision.
+
+#### Key Features
+
+- Secure User Registration and Authentication
+- Retinal Image Screening
+- External Eye Disease Screening
+- Automated Image Quality Validation
 - Deep Learning-Based Disease Classification
-- Grad-CAM Heatmap Visualization
-- Automated PDF Reports and Screening History
+- Prediction Confidence Scores
+- Grad-CAM Explainable AI Visualization
+- Screening History Management
+- Automated PDF Report Generation
+- Responsive Web Interface
 
-**Technologies:** Python, Flask, TensorFlow, Keras,
-EfficientNetB0, OpenCV, SQLite, HTML, CSS, JavaScript.
+**Technology Stack:**
 
-**Environment:** Ubuntu Linux (WSL), Windows, VS Code.
+Python, Flask, TensorFlow, Keras, EfficientNetB0, OpenCV, SQLite, HTML, CSS, JavaScript.
 
----
-
-### 🛡️ FinGuard AI
-**Online Transaction Fraud Detection System**
-
-**Project Scope**
-
-- Machine Learning-Based Fraud Detection
-- Real-Time Transaction Monitoring
-- Transaction Risk Scoring and Alerts
-- Secure Authentication and Role-Based Access
-
-**Technology Stack:** Python, FastAPI, PostgreSQL,
-SQLAlchemy, JWT, Scikit-learn.
+[View Repository](https://github.com/sandeepgouda083-dev/EyeCare-AI)
 
 ---
 
-### 🔐 ScamShield
-**AI-Based Online Fraud and Scam Detection System**
+### 🏠 InteriorIQ AI
 
-**Project Scope**
+**AI-Powered Smart Interior Design and Personalized Furniture Recommendation System**
 
-- AI-Based Scam Message and Email Detection
-- Phishing URL and Fake Website Detection
-- UPI Payment and QR Code Scam Analysis
-- AI Risk Assessment and Safety Alerts
+An intelligent interior design application that generates room design concepts and recommends furniture based on user preferences, room dimensions and budget.
 
-**Technology Stack:** Python, React.js, FastAPI,
-PostgreSQL, Machine Learning, NLP, Tailwind CSS.
+#### Key Features
+
+- Room Image Upload
+- AI-Powered Interior Design Generation
+- Personalized Furniture Recommendations
+- Room Dimension-Based Suggestions
+- Budget-Based Furniture Recommendations
+- Interior Style and Colour Customization
+- Local Stable Diffusion Image Generation
+- Interactive and Responsive Dashboard
+
+**Technology Stack:**
+
+Python, FastAPI, Stable Diffusion, PyTorch, SQLite, HTML, CSS, JavaScript.
+
+[View Repository](https://github.com/sandeepgouda083-dev/InteriorIQ-AI)
 
 ---
 
 ## 🎓 Education
 
-**Master of Computer Applications (MCA)**
+### Master of Computer Applications (MCA)
+
 - The Oxford College of Engineering, Bengaluru
 - 2025 – 2027
+- Current Aggregate: 78.25%
 
-**Bachelor of Computer Applications (BCA)**
+### Bachelor of Computer Applications (BCA)
+
 - Government First Grade College, Honnavara
 - 2022 – 2025
+- CGPA: 7.14
+
+---
 
 ## 🏆 Certifications
 
+- 🏅 Gemini for Bharat Challenge – Certificate of Participation (2026)
 - ☁️ NPTEL – Cloud Computing (2026)
-- 🤖 IBM – Generative AI (2025)
+- 🤖 IBM – Generative AI in Action (2025)
+
+---
 
 ## 📊 GitHub Statistics
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=sandeepgouda083-dev&show_icons=true&theme=tokyonight&hide_border=true)
 
+![GitHub Streak](https://streak-stats.demolab.com?user=sandeepgouda083-dev&theme=tokyonight&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=sandeepgouda083-dev&layout=compact&theme=tokyonight&hide_border=true)
+
 ---
 
-<h3 align="center">
-⭐ Learn • Build • Innovate
-</h3>
+## 📫 Connect With Me
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sandeepgouda083-dev)
+
+[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sandeepgouda083@gmail.com)
+
+---
+
+### 💡 Learn • Build • Innovate
+
+![Profile Views](https://komarev.com/ghpvc/?username=sandeepgouda083-dev&color=blue&style=flat)
