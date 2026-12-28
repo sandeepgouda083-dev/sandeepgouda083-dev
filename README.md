@@ -1,4 +1,3 @@
-
 # Hi 👋, I'm Sandeep Dharma Gouda
 
 ### Aspiring Software Developer | Python | Full Stack Development | AI & ML
@@ -17,6 +16,7 @@
 - 🚀 Open to Software Developer and AI Engineering Internship opportunities.
 
 ---
+
 ## 🛠️ Technical Skills
 
 ![Skills](https://skillicons.dev/icons?i=python,java,js,mysql,git,linux)
@@ -76,6 +76,43 @@ An intelligent interior design application that generates room design concepts a
 Python, FastAPI, Stable Diffusion, PyTorch, SQLite, HTML, CSS, JavaScript.
 
 [View Repository](https://github.com/sandeepgouda083-dev/InteriorIQ-AI)
+
+---
+
+### 🚘 DriveGuard AI
+
+**AI-Powered Intelligent Driver Monitoring and Road Safety Alert System**
+
+An intelligent driver monitoring research application designed to identify potential signs of driver drowsiness and distraction using Artificial Intelligence and Computer Vision.
+
+#### Key Features
+
+- User Registration and Authentication
+- Real-Time Driver Monitoring
+- AI-Based Facial Landmark Detection
+- Eye Closure and Blink Detection
+- Possible Yawn Detection
+- Head Movement Analysis
+- Experimental Driver Risk Assessment
+- Audio and Voice Warning System
+- Video Upload and Analysis
+- Driver Monitoring Simulation
+- Emergency Contact Management
+- GPS and Emergency SMS Preview
+- Monitoring History and Reports
+- PDF and CSV Export
+- English and Kannada Interface
+- Interactive and Responsive Dashboard
+
+**Technology Stack:**
+
+Python, FastAPI, MediaPipe, Computer Vision, CLIP, ONNX Runtime, SQLite, HTML, CSS, JavaScript, WebAssembly.
+
+**Development Status:** Under Development (80%)
+
+**Research Prototype:** Stationary testing only.
+
+[View Repository](https://github.com/sandeepgouda083-dev/DriveGuard-AI)
 
 ---
 
